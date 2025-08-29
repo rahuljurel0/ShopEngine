@@ -1,0 +1,25 @@
+header {
+  background-color: #ff0000e2;
+  color: #fff;
+  padding: 10px 0;
+}
+
+header .logo .menu-toggle {
+  font-size: 22px;
+  margin-left: 10px;
+  transition: all 0.5s ease-in-out;
+  cursor: pointer;
+}
+
+header nav ul li {
+  margin-right: 30px;
+  font-size: 15px;
+}
+header nav ul li a {
+  color: #fff;
+}
+header nav ul li i {
+  margin-right: 8px;
+}
+
+
